@@ -1,0 +1,72 @@
+/* Página principal del grupo — se carga después de Bootstrap local */
+:root{
+  --fondo:#14121f; --fondo-2:#1c1a2b; --linea:rgba(240,236,250,.14);
+  --texto:#f1eefa; --suave:#aaa6c4;
+  --deivy:#ffc247; --deivy-t:#15132b;
+  --carla:#e3c79a; --carla-m:#c2459b;
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--fondo); color:var(--texto);
+  font-family:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  line-height:1.6; min-height:100vh; display:flex; flex-direction:column;
+}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--deivy); outline-offset:3px; border-radius:6px}
+
+.barra{border-bottom:1px solid var(--linea)}
+.barra .marca{font-weight:600; letter-spacing:.01em; text-decoration:none}
+.barra .nav-link{color:var(--suave); padding:.5rem .9rem}
+.barra .nav-link:hover{color:var(--texto)}
+
+.portada{padding:clamp(3rem,8vw,6.5rem) 0 clamp(2rem,5vw,3.5rem)}
+.portada h1{
+  font-family:"Bahnschrift","Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;
+  font-weight:700; font-size:clamp(2.3rem,6.2vw,4.6rem); line-height:1.04;
+  letter-spacing:-.02em; max-width:15ch; margin:0 0 1.4rem;
+}
+.portada .intro{color:var(--suave); font-size:1.15rem; max-width:62ch}
+.portada .materia{color:var(--suave); font-size:.98rem; margin-top:1.4rem}
+.integrantes{display:flex; flex-wrap:wrap; gap:.6rem 1.6rem; margin:1.6rem 0 0; padding:0; list-style:none}
+.integrantes li{display:flex; align-items:center; gap:.6rem; font-weight:500}
+.punto{width:.7rem; height:.7rem; border-radius:50%; display:inline-block}
+.punto.d{background:var(--deivy)} .punto.c{background:var(--carla-m)}
+
+.tarjeta-persona{
+  position:relative; display:flex; flex-direction:column; height:100%;
+  background:var(--fondo-2); border:1px solid var(--linea); border-radius:1.1rem;
+  padding:1.8rem; overflow:hidden; text-decoration:none; color:var(--texto);
+  transition:transform .2s ease, border-color .2s ease;
+}
+.tarjeta-persona:hover{transform:translateY(-4px); color:var(--texto)}
+.tarjeta-persona.deivy:hover{border-color:var(--deivy)}
+.tarjeta-persona.carla:hover{border-color:var(--carla-m)}
+.monograma{
+  width:4.6rem; height:4.6rem; border-radius:1.1rem; display:grid; place-items:center;
+  font-family:"Bahnschrift","Segoe UI",system-ui,sans-serif; font-weight:700; font-size:1.7rem;
+  margin-bottom:1.3rem; letter-spacing:.02em;
+}
+.deivy .monograma{background:var(--deivy); color:var(--deivy-t)}
+.carla .monograma{background:var(--carla); color:#2a1626; box-shadow:inset 0 0 0 3px var(--carla-m)}
+.tarjeta-persona h2{font-size:1.5rem; font-weight:700; margin:0 0 .25rem}
+.tarjeta-persona .rol{color:var(--suave); margin:0 0 1rem; font-size:.95rem}
+.tarjeta-persona p.desc{color:var(--suave); margin-bottom:1.6rem}
+.tarjeta-persona .ir{
+  margin-top:auto; display:inline-flex; align-items:center; gap:.5rem;
+  font-weight:600; padding:.6rem 1.1rem; border-radius:999px; align-self:flex-start;
+}
+.deivy .ir{background:var(--deivy); color:var(--deivy-t)}
+.carla .ir{background:var(--carla); color:#2a1626}
+
+.pie{margin-top:auto; border-top:1px solid var(--linea); color:var(--suave); font-size:.92rem; padding:1.4rem 0}
+.seccion{padding:1rem 0 clamp(3rem,7vw,5rem)}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .tarjeta-persona{transition:none}
+  .tarjeta-persona:hover{transform:none}
+}
+
+/* El Bootstrap local (Cerulean) pinta los títulos de azul: se restablece */
+h1,h2,h3,.h1,.h2,.h3{color:var(--texto)}
+.barra .marca{color:var(--texto)}
