@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capturas del trabajo con Git | Deivy Alfredo Perez Rojas</title>
+  <link rel="stylesheet" href="../../../assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../css/estilos.css">
+  <style>
+    .paso{margin:0 0 3rem}
+    .paso figcaption{margin-bottom:.9rem;max-width:46rem}
+    .paso figcaption strong{display:block;font-size:1.15rem;color:#fff}
+    .paso figcaption span{color:rgba(255,255,255,.72)}
+    .paso img{max-width:100%;height:auto;border-radius:.75rem;border:1px solid rgba(255,255,255,.18)}
+  </style>
+</head>
+<body>
+  <div class="act-barra">
+    <div class="container">
+      <a href="index.html">Volver a la actividad</a>
+    </div>
+  </div>
+  <main class="act-main">
+    <div class="container">
+      <h1 class="act-titulo">Capturas del trabajo con Git</h1>
+      <p class="act-texto mb-5">Estos son los pasos que seguí en la terminal, en orden, para crear los tres commits y subir el proyecto a GitHub.</p>
+      <figure class="paso">
+        <figcaption><strong>1. Configurar mi nombre y correo, e iniciar el repositorio</strong><span>Con git config dejé mi nombre y correo, y con git init inicié Git en la carpeta del proyecto. git status muestra los archivos aún sin seguimiento.</span></figcaption>
+        <img src="img/git-01-configurar-e-iniciar.png" alt="Configurar mi nombre y correo, e iniciar el repositorio" loading="lazy">
+      </figure>
+      <figure class="paso">
+        <figcaption><strong>2. Primer commit: página principal y estilos</strong><span>Agregué index.html y la carpeta css con git add y creé el primer commit con un mensaje descriptivo.</span></figcaption>
+        <img src="img/git-02-primer-commit.png" alt="Primer commit: página principal y estilos" loading="lazy">
+      </figure>
+      <figure class="paso">
+        <figcaption><strong>3. Agregar las cinco páginas</strong><span>Con git add sumé perfil, formación, experiencia, proyectos y referencias, y revisé con git status lo que iba a incluir.</span></figcaption>
+        <img src="img/git-03-agregar-paginas.png" alt="Agregar las cinco páginas" loading="lazy">
+      </figure>
+      <figure class="paso">
+        <figcaption><strong>4. Segundo commit y preparación de js e img</strong><span>Hice el segundo commit con las cinco páginas y luego agregué las carpetas js e img con git add.</span></figcaption>
+        <img src="img/git-04-segundo-commit.png" alt="Segundo commit y preparación de js e img" loading="lazy">
+      </figure>
+      <figure class="paso">
+        <figcaption><strong>5. Tercer commit: scripts de JavaScript e imágenes</strong><span>El tercer commit guardó los archivos de js y las imágenes del proyecto.</span></figcaption>
+        <img src="img/git-05-tercer-commit.png" alt="Tercer commit: scripts de JavaScript e imágenes" loading="lazy">
+      </figure>
+      <figure class="paso">
+        <figcaption><strong>6. Historial de commits</strong><span>git log --oneline y git log muestran los tres commits con su autor, fecha y descripción.</span></figcaption>
+        <img src="img/git-06-historial.png" alt="Historial de commits" loading="lazy">
+      </figure>
+      <figure class="paso">
+        <figcaption><strong>7. Conectar con GitHub y subir el proyecto</strong><span>Renombré la rama a main, conecté el repositorio remoto con git remote add origin y subí todo con git push.</span></figcaption>
+        <img src="img/git-07-subir-a-github.png" alt="Conectar con GitHub y subir el proyecto" loading="lazy">
+      </figure>
+    </div>
+  </main>
+</body>
+</html>

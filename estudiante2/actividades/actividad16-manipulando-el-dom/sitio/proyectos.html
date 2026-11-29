@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos - Deivy Perez</title>
+  <link href="vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Deivy Perez</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Datos personales</a></li>
+          <li class="nav-item"><a class="nav-link" href="perfil.html">Perfil profesional</a></li>
+          <li class="nav-item"><a class="nav-link" href="experiencia.html">Experiencia laboral</a></li>
+          <li class="nav-item"><a class="nav-link" href="formacion.html">Formación académica</a></li>
+          <li class="nav-item"><a class="nav-link active" href="proyectos.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="referencias.html">Referencias</a></li>
+        </ul>
+        <button id="btnModo" class="btn btn-outline-light btn-sm">Modo oscuro</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <div class="banner">
+      <h1><i class="bi bi-lightbulb-fill"></i> Proyectos personales y académicos</h1>
+      <p>Cosas que he hecho y de las que estoy orgulloso</p>
+    </div>
+    <div class="mb-3">
+      <button class="btn btn-dark btn-sm filtro" data-filtro="todos">Todos</button>
+      <button class="btn btn-outline-success btn-sm filtro" data-filtro="academico">Académicos</button>
+      <button class="btn btn-outline-primary btn-sm filtro" data-filtro="personal">Personales</button>
+    </div>
+
+    <div class="row">
+      <div class="col-md-6 mb-4 proyecto-col" data-categoria="academico">
+        <div class="card proyecto h-100">
+          <div id="carruselPomelo" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active"><img src="img/pomelo1.jpg" class="d-block w-100" alt="Plantines del proyecto integrador"></div>
+              <div class="carousel-item"><img src="img/pomelo2.jpg" class="d-block w-100" alt="Planta de cítricos del proyecto"></div>
+              <div class="carousel-item"><img src="img/pomelo3.jpg" class="d-block w-100" alt="Trabajo en el proyecto integrador"></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselPomelo" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselPomelo" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Proyecto integrador: aprovechamiento del pomelo</h5>
+            <p class="card-text">Proyecto del ámbito de Agroecología sobre los cítricos, en especial el pomelo,
+            y cómo aprovechar su producción. Con este proyecto del BTH conseguí mi doble titulación: bachiller y Agroecología.</p>
+            <span class="badge bg-success">Académico</span>
+            <span class="badge bg-secondary">Agroecología</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 mb-4 proyecto-col" data-categoria="personal">
+        <div class="card proyecto h-100">
+          <img src="img/proyecto-web.jpg" class="card-img-top" alt="Mi sitio web de perfil profesional">
+          <div class="card-body">
+            <h5 class="card-title">Mi sitio web de perfil profesional</h5>
+            <p class="card-text">Sitio de varias páginas hecho para la materia de Programación Web I, con
+            HTML, CSS, JavaScript y Bootstrap. Es el sitio que estás viendo ahora.</p>
+            <span class="badge bg-primary">Personal</span>
+            <span class="badge bg-secondary">HTML</span>
+            <span class="badge bg-secondary">CSS</span>
+            <span class="badge bg-secondary">JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <table class="table table-sm w-auto">
+      <caption>Resumen de proyectos</caption>
+      <tr><th>Proyecto</th><th>Tipo</th><th>Tema o herramientas</th></tr>
+      <tr><td>Proyecto integrador</td><td>Académico</td><td>Agroecología, cítricos (pomelo)</td></tr>
+      <tr><td>Sitio web de perfil</td><td>Personal</td><td>HTML, CSS, JavaScript, Bootstrap</td></tr>
+    </table>
+
+  </main>
+
+  <footer>
+    <p class="mb-0">Deivy Alfredo Perez Rojas - Programación Web I - Univalle</p>
+  </footer>
+
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/proyectos.js"></script>
+</body>
+</html>

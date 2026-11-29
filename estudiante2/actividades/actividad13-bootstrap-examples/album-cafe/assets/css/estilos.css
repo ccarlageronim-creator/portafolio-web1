@@ -1,0 +1,60 @@
+/* Estilos propios sobre Bootstrap 5.3 - tema: Cafés de Bolivia */
+:root {
+  --cafe-oscuro: #2b1d12;
+  --cafe-medio: #6f4a2f;
+  --crema: #f4e6d3;
+}
+
+body {
+  background-color: #faf5ee;
+}
+
+.navbar-cafe {
+  background-color: var(--cafe-oscuro);
+}
+
+.hero {
+  background: linear-gradient(rgba(27, 17, 11, .65), rgba(27, 17, 11, .8)),
+    url("../img/hero.svg") center / cover no-repeat;
+  color: var(--crema);
+}
+
+.hero h1 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.btn-cafe {
+  background-color: var(--cafe-medio);
+  border-color: var(--cafe-medio);
+  color: #fff;
+}
+
+.btn-cafe:hover {
+  background-color: var(--cafe-oscuro);
+  border-color: var(--cafe-oscuro);
+  color: #fff;
+}
+
+.card {
+  border: 0;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 .75rem 1.5rem rgba(43, 29, 18, .2) !important;
+}
+
+.card-img-top {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+footer {
+  background-color: var(--cafe-oscuro);
+  color: var(--crema);
+}
+
+footer a {
+  color: var(--crema);
+}

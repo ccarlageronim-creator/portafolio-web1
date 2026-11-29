@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cine Central: cartelera</title>
+    <!--vincular el archivo CSS de bootstrap-->
+    <link rel="stylesheet" href="../../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="#inicio">
+                Cine Central
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir menú">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#cartelera">
+                            Cartelera
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#estrenos">
+                            Estrenos
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#estadisticas">
+                            Estadísticas
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<!-- ============ CAROUSEL (5 imágenes locales) ============ -->
+<section id="inicio" class="container-fluid p-0">
+
+    <div id="carruselPeliculas"
+         class="carousel slide"
+         data-bs-ride="carousel">
+
+        <!-- Indicadores -->
+        <div class="carousel-indicators">
+
+            <button type="button"
+                    data-bs-target="#carruselPeliculas"
+                    data-bs-slide-to="0"
+                    class="active"
+                    aria-current="true"
+                    aria-label="Imagen 1"></button>
+
+            <button type="button"
+                    data-bs-target="#carruselPeliculas"
+                    data-bs-slide-to="1"
+                    aria-label="Imagen 2"></button>
+
+            <button type="button"
+                    data-bs-target="#carruselPeliculas"
+                    data-bs-slide-to="2"
+                    aria-label="Imagen 3"></button>
+
+            <button type="button"
+                    data-bs-target="#carruselPeliculas"
+                    data-bs-slide-to="3"
+                    aria-label="Imagen 4"></button>
+
+            <button type="button"
+                    data-bs-target="#carruselPeliculas"
+                    data-bs-slide-to="4"
+                    aria-label="Imagen 5"></button>
+
+        </div>
+
+        <!-- Imágenes -->
+        <div class="carousel-inner">
+
+            <figure class="carousel-item active mb-0">
+                <img src="img/pelicula1.jpg"
+                     class="d-block w-100"
+                     style="height: 500px; object-fit: cover;"
+                     alt="Escena de la película 1">
+                <figcaption class="carousel-caption">
+                    <h2>Ciudad en llamas</h2>
+                    <p>Acción · Sala 1 · 19:00 y 21:30</p>
+                </figcaption>
+            </figure>
+
+            <figure class="carousel-item mb-0">
+                <img src="img/pelicula2.jpg"
+                     class="d-block w-100"
+                     style="height: 500px; object-fit: cover;"
+                     alt="Escena de la película 2">
+                <figcaption class="carousel-caption">
+                    <h2>Un domingo de locos</h2>
+                    <p>Comedia · Sala 2 · 18:00 y 20:30</p>
+                </figcaption>
+            </figure>
+
+            <figure class="carousel-item mb-0">
+                <img src="img/pelicula3.jpg"
+                     class="d-block w-100"
+                     style="height: 500px; object-fit: cover;"
+                     alt="Escena de la película 3">
+                <figcaption class="carousel-caption">
+                    <h2>Lluvia de otoño</h2>
+                    <p>Drama · Sala 3 · 17:30 y 20:00</p>
+                </figcaption>
+            </figure>
+
+            <figure class="carousel-item mb-0">
+                <img src="img/pelicula4.jpg"
+                     class="d-block w-100"
+                     style="height: 500px; object-fit: cover;"
+                     alt="Escena de la película 4">
+                <figcaption class="carousel-caption">
+                    <h2>Aventura en las estrellas</h2>
+                    <p>Animación · Sala 4 · 16:00 y 18:30</p>
+                </figcaption>
+            </figure>
+
+            <figure class="carousel-item mb-0">
+                <img src="img/pelicula5.jpg"
+                     class="d-block w-100"
+                     style="height: 500px; object-fit: cover;"
+                     alt="Escena de la película 5">
+                <figcaption class="carousel-caption">
+                    <h2>La casa del bosque</h2>
+                    <p>Terror · Sala 5 · 21:00 y 23:00</p>
+                </figcaption>
+            </figure>
+
+        </div>
+
+        <!-- Botón anterior -->
+        <button class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carruselPeliculas"
+                data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"
+                  aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+
+        <!-- Botón siguiente -->
+        <button class="carousel-control-next"
+                type="button"
+                data-bs-target="#carruselPeliculas"
+                data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"
+                  aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+
+    </div>
+</section>
+
+<!-- ============ CARTELERA (tarjetas con grilla) ============ -->
+<section id="cartelera" class="container py-5">
+
+    <h2 class="text-center mb-4">
+        En cartelera esta semana
+    </h2>
+
+    <div class="row g-4">
+
+        <!-- Tarjeta 1 -->
+        <div class="col-12 col-md-4">
+            <article class="card h-100">
+
+                <img src="img/pelicula1.jpg"
+                     class="card-img-top"
+                     style="height: 220px; object-fit: cover;"
+                     alt="Cartel de la película 1">
+
+                <div class="card-body">
+                    <h3 class="card-title h5">
+                        Ciudad en llamas
+                    </h3>
+
+                    <p class="card-text">
+                        Un bombero retirado debe cruzar la ciudad en una noche de caos para salvar a su familia.
+                    </p>
+
+                    <p class="card-text">
+                        <small class="text-muted">Acción · 120 min</small>
+                    </p>
+
+                    <a href="#contacto"
+                       class="btn btn-warning">
+                        Reservar entradas
+                    </a>
+                </div>
+
+            </article>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="col-12 col-md-4">
+            <article class="card h-100">
+
+                <img src="img/pelicula2.jpg"
+                     class="card-img-top"
+                     style="height: 220px; object-fit: cover;"
+                     alt="Cartel de la película 2">
+
+                <div class="card-body">
+                    <h3 class="card-title h5">
+                        Un domingo de locos
+                    </h3>
+
+                    <p class="card-text">
+                        Dos vecinos compiten por organizar la mejor fiesta del barrio y todo sale al revés.
+                    </p>
+
+                    <p class="card-text">
+                        <small class="text-muted">Comedia · 98 min</small>
+                    </p>
+
+                    <a href="#contacto"
+                       class="btn btn-warning">
+                        Reservar entradas
+                    </a>
+                </div>
+
+            </article>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col-12 col-md-4">
+            <article class="card h-100">
+
+                <img src="img/pelicula3.jpg"
+                     class="card-img-top"
+                     style="height: 220px; object-fit: cover;"
+                     alt="Cartel de la película 3">
+
+                <div class="card-body">
+                    <h3 class="card-title h5">
+                        Lluvia de otoño
+                    </h3>
+
+                    <p class="card-text">
+                        Una pianista vuelve a su pueblo y enfrenta el pasado que dejó atrás.
+                    </p>
+
+                    <p class="card-text">
+                        <small class="text-muted">Drama · 134 min</small>
+                    </p>
+
+                    <a href="#contacto"
+                       class="btn btn-warning">
+                        Reservar entradas
+                    </a>
+                </div>
+
+            </article>
+        </div>
+
+    </div>
+</section>
+
+<!-- ============ PRÓXIMOS ESTRENOS ============ -->
+<section id="estrenos" class="bg-dark text-white py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-4">
+            Próximos estrenos
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6">
+                <article class="card h-100">
+                    <img src="img/pelicula4.jpg"
+                         class="card-img-top"
+                         style="height: 220px; object-fit: cover;"
+                         alt="Cartel de la película 4">
+                    <div class="card-body">
+                        <h3 class="card-title h5">
+                            Aventura en las estrellas
+                        </h3>
+                        <p class="card-text">
+                            Un pequeño robot y su amiga viajan entre planetas para devolver una estrella a su cielo.
+                        </p>
+                        <p class="card-text">
+                            <small class="text-muted">
+                                Estreno: <time datetime="2026-11-06">6 de noviembre</time>
+                            </small>
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <article class="card h-100">
+                    <img src="img/pelicula5.jpg"
+                         class="card-img-top"
+                         style="height: 220px; object-fit: cover;"
+                         alt="Cartel de la película 5">
+                    <div class="card-body">
+                        <h3 class="card-title h5">
+                            La casa del bosque
+                        </h3>
+                        <p class="card-text">
+                            Una familia descubre que su nueva casa guarda un secreto que no quiere ser encontrado.
+                        </p>
+                        <p class="card-text">
+                            <small class="text-muted">
+                                Estreno: <time datetime="2026-11-13">13 de noviembre</time>
+                            </small>
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============ TABLA DE ESTADÍSTICAS ============ -->
+<section id="estadisticas" class="container py-5">
+
+    <h2 class="text-center mb-2">
+        Estadísticas de la semana
+    </h2>
+
+    <p class="text-center mb-4">
+        Datos de ejemplo de la semana.
+    </p>
+
+    <div class="row justify-content-center">
+
+        <div class="col-12 col-lg-10">
+
+            <div class="table-responsive">
+                <table class="table table-striped table-hover align-middle">
+                    <caption>Ventas y calificaciones por película</caption>
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Película</th>
+                            <th scope="col">Género</th>
+                            <th scope="col">Duración</th>
+                            <th scope="col">Entradas vendidas</th>
+                            <th scope="col">Calificación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Ciudad en llamas</th>
+                            <td>Acción</td>
+                            <td>120 min</td>
+                            <td>1.850</td>
+                            <td>8,4 / 10</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Un domingo de locos</th>
+                            <td>Comedia</td>
+                            <td>98 min</td>
+                            <td>1.420</td>
+                            <td>7,6 / 10</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lluvia de otoño</th>
+                            <td>Drama</td>
+                            <td>134 min</td>
+                            <td>980</td>
+                            <td>8,9 / 10</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Aventura en las estrellas</th>
+                            <td>Animación</td>
+                            <td>105 min</td>
+                            <td>2.100</td>
+                            <td>8,1 / 10</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">La casa del bosque</th>
+                            <td>Terror</td>
+                            <td>110 min</td>
+                            <td>1.230</td>
+                            <td>7,2 / 10</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row" colspan="3">Total de entradas</th>
+                            <td colspan="2"><strong>7.580</strong></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============ FORMULARIO DE CONTACTO ============ -->
+<section id="contacto" class="bg-light py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-4">
+            Contacta con nosotros
+        </h2>
+
+        <p class="text-center">
+            ¿Quieres reservar entradas o tienes una consulta?
+            Escríbenos.
+        </p>
+
+        <div class="row justify-content-center">
+
+            <div class="col-12 col-md-8 col-lg-6">
+
+                <form>
+
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">
+                            Nombre completo
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               id="nombre"
+                               name="nombre"
+                               placeholder="Escribe tu nombre"
+                               required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="correo" class="form-label">
+                            Correo electrónico
+                        </label>
+
+                        <input type="email"
+                               class="form-control"
+                               id="correo"
+                               name="correo"
+                               placeholder="ejemplo@correo.com"
+                               required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="pelicula" class="form-label">
+                            Película de interés
+                        </label>
+
+                        <select class="form-select"
+                                id="pelicula"
+                                name="pelicula">
+                            <option value="">Selecciona una película</option>
+                            <option>Ciudad en llamas</option>
+                            <option>Un domingo de locos</option>
+                            <option>Lluvia de otoño</option>
+                            <option>Aventura en las estrellas</option>
+                            <option>La casa del bosque</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="mensaje" class="form-label">
+                            Mensaje
+                        </label>
+
+                        <textarea class="form-control"
+                                  id="mensaje"
+                                  name="mensaje"
+                                  rows="4"
+                                  placeholder="Escribe tu mensaje"
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit"
+                            class="btn btn-warning">
+                        Enviar mensaje
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer style="background-color: #212529; color: white; padding: 30px 0;">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <section class="col-12 col-md-4">
+                <h3>Cine Central</h3>
+                <p>Las mejores películas, en pantalla grande.</p>
+            </section>
+
+            <nav class="col-12 col-md-4" aria-label="Enlaces rápidos">
+                <h3>Enlaces rápidos</h3>
+                <ul class="list-unstyled">
+                    <li><a href="#inicio" style="color:white;">Inicio</a></li>
+                    <li><a href="#cartelera" style="color:white;">Cartelera</a></li>
+                    <li><a href="#estrenos" style="color:white;">Estrenos</a></li>
+                    <li><a href="#estadisticas" style="color:white;">Estadísticas</a></li>
+                    <li><a href="#contacto" style="color:white;">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <section class="col-12 col-md-4">
+                <h3>Información de contacto</h3>
+                <address>
+                    Dirección: Av. Principal #123<br>
+                    Teléfono: +591 000 00000<br>
+                    Correo: info@cinecentral.example<br>
+                    Horario: todos los días, 15:00 a 23:30
+                </address>
+            </section>
+
+        </div>
+
+        <hr>
+
+        <p style="text-align:center; margin-bottom:0;">
+            Estudiante: <strong>Deivy Alfredo Perez Rojas</strong> · Programación web · 2026
+        </p>
+        <p style="text-align:center; margin-bottom:0;">
+            © 2026 Cine Central. Proyecto académico.
+        </p>
+
+    </div>
+</footer>
+
+    <!--Vinculamos el archivo js de bootstrap con etiqueta script-->
+    <script src="../../../assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

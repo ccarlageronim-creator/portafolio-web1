@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Uso de la tipografía en HTML y CSS</title>
+<style>
+  body{margin:0; padding:30px; background:#fdfdfb; color:#222;}
+  h1{font-family: Georgia, 'Times New Roman', serif; color:#1b2a4a;}
+  h2{font-family: Verdana, sans-serif; color:#2e5aac; border-bottom:2px solid #2e5aac; padding-bottom:4px;}
+
+  /* 1. Familia tipográfica (serif / sans-serif / monospace) */
+  .serif{ font-family: Georgia, 'Times New Roman', serif; }
+  .sans{ font-family: Verdana, Arial, sans-serif; }
+  .mono{ font-family: 'Courier New', Courier, monospace; }
+
+  /* 2. Tamaño de fuente: distintas unidades */
+  .tam-px{ font-size:14px; }
+  .tam-em{ font-size:1.4em; }
+  .tam-rem{ font-size:1.8rem; }
+
+  /* 3. Peso y estilo */
+  .peso-normal{ font-weight:400; }
+  .peso-bold{ font-weight:700; }
+  .cursiva{ font-style:italic; }
+
+  /* 4. Interlineado y espaciado (legibilidad) */
+  .parrafo{
+    max-width:560px; line-height:1.7; letter-spacing:0.3px; margin:10px 0;
+  }
+
+  /* 5. Transformación y decoración de texto */
+  .mayus{ text-transform:uppercase; letter-spacing:2px; }
+  .subrayado{ text-decoration:underline; }
+
+  /* 6. Jerarquía tipográfica típica de un documento web */
+  .titulo-principal{ font-family:Georgia,serif; font-size:2.2rem; font-weight:700; margin:6px 0;}
+  .subtitulo{ font-family:Verdana,sans-serif; font-size:1.1rem; color:#555; font-weight:400; margin:0 0 14px;}
+</style>
+</head>
+<body>
+  <h1>Ejemplo: Uso de la tipografía en HTML y CSS</h1>
+
+  <h2>1. Familias tipográficas</h2>
+  <p class="serif">Texto con familia serif (Georgia) — usada en cuerpos de lectura largos.</p>
+  <p class="sans">Texto con familia sans-serif (Verdana) — usada en interfaces y pantallas.</p>
+  <p class="mono">Texto con familia monospace (Courier New) — usada para código.</p>
+
+  <h2>2. Tamaños con distintas unidades</h2>
+  <p class="tam-px">Tamaño fijo en píxeles: 14px</p>
+  <p class="tam-em">Tamaño relativo al padre: 1.4em</p>
+  <p class="tam-rem">Tamaño relativo a la raíz: 1.8rem</p>
+
+  <h2>3. Peso, estilo y legibilidad</h2>
+  <p class="parrafo peso-normal">Este párrafo usa peso normal (400) y un interlineado de 1.7 para mejorar la legibilidad en bloques largos de texto.</p>
+  <p class="parrafo peso-bold">Este párrafo usa peso negrita (700) para dar énfasis visual.</p>
+  <p class="parrafo cursiva">Este párrafo usa estilo cursivo (italic), común para citas o énfasis suave.</p>
+
+  <h2>4. Jerarquía tipográfica de una página</h2>
+  <div class="titulo-principal">Título principal (H1 visual)</div>
+  <div class="subtitulo">Subtítulo o bajada de texto</div>
+  <p class="mayus">texto en mayúsculas con espaciado</p>
+  <p class="subrayado">texto subrayado</p>
+</body>
+</html>

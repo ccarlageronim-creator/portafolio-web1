@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica CSS y style</title>
+
+    <!--estilos internos: se escriben dentro de la etiqueta style-->
+    <style>
+        /*selector de etiqueta: afecta a todos los elementos de ese tipo*/
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f1fa;
+            color: #2b2540;
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 24px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #3d2c8d;
+        }
+
+        h2 {
+            border-bottom: 3px solid #3d2c8d;
+            padding-bottom: 6px;
+            margin-top: 40px;
+        }
+
+        /*selector de clase (.): se puede usar en muchos elementos*/
+        .frase {
+            background-color: #ffffff;
+            border-left: 6px solid #9b8fd8;
+            padding: 12px 16px;
+            margin: 14px 0;
+            font-style: italic;
+        }
+
+        .autor {
+            display: block;
+            margin-top: 6px;
+            font-style: normal;
+            font-weight: bold;
+            text-align: right;
+        }
+
+        .antigua {
+            border-left-color: #b5651d;
+        }
+
+        .moderna {
+            border-left-color: #1d8fb5;
+        }
+
+        /*selector de id (#): afecta a un solo elemento*/
+        #frase1 {
+            background-color: #fff3d6;
+        }
+
+        #frase4 {
+            font-size: 1.15em;
+            color: #7a1f3d;
+        }
+
+        #frase6 {
+            background-color: #dff3fa;
+        }
+
+        /*lista de lenguajes: cada tipo de lenguaje se pinta con su clase*/
+        #lenguajes {
+            list-style: none;
+            padding: 0;
+        }
+
+        #lenguajes li {
+            padding: 10px 14px;
+            margin: 6px 0;
+            border-radius: 6px;
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        .web {
+            background-color: #e0780f;
+        }
+
+        .general {
+            background-color: #2f7d4f;
+        }
+
+        .sistemas {
+            background-color: #3d5fc4;
+        }
+
+        .movil {
+            background-color: #8a3fb5;
+        }
+    </style>
+</head>
+<body>
+    <h1>Práctica de CSS y style</h1>
+
+    <!--agregar 6 frases celebres, seleccionar por id y clases-->
+    <h2>Frases célebres</h2>
+
+    <p class="frase antigua" id="frase1">
+        Pienso, luego existo.
+        <span class="autor">René Descartes</span>
+    </p>
+
+    <p class="frase antigua" id="frase2">
+        Solo sé que no sé nada.
+        <span class="autor">Sócrates</span>
+    </p>
+
+    <p class="frase moderna" id="frase3">
+        La imaginación es más importante que el conocimiento.
+        <span class="autor">Albert Einstein</span>
+    </p>
+
+    <p class="frase antigua" id="frase4">
+        El que lee mucho y anda mucho, ve mucho y sabe mucho.
+        <span class="autor">Miguel de Cervantes</span>
+    </p>
+
+    <p class="frase moderna" id="frase5">
+        Cualquier tecnología suficientemente avanzada es indistinguible de la magia.
+        <span class="autor">Arthur C. Clarke</span>
+    </p>
+
+    <p class="frase moderna" id="frase6">
+        La mejor forma de predecir el futuro es inventarlo.
+        <span class="autor">Alan Kay</span>
+    </p>
+
+    <!--crear una lista de lenguajes de programacion (10), pintar cada uno segun su tipo con clases-->
+    <h2>Lenguajes de programación</h2>
+
+    <!--tambien se puede dar estilo directamente en la etiqueta con el atributo style-->
+    <p style="color: #6b6489; font-size: 0.95em;">
+        Naranja: web. Verde: propósito general. Azul: sistemas. Morado: móvil.
+    </p>
+
+    <ul id="lenguajes">
+        <li class="web">JavaScript</li>
+        <li class="web">PHP</li>
+        <li class="web">TypeScript</li>
+        <li class="general">Python</li>
+        <li class="general">Java</li>
+        <li class="general">C#</li>
+        <li class="sistemas">C</li>
+        <li class="sistemas">C++</li>
+        <li class="movil">Kotlin</li>
+        <li class="movil">Swift</li>
+    </ul>
+</body>
+</html>

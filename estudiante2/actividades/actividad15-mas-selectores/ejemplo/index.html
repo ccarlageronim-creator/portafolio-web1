@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explorando el Sistema Solar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b1026;
+      color: #e8ecff;
+      text-align: center;
+    }
+    header { padding: 30px 15px 10px; }
+    h1 { margin: 0; color: #ffd166; }
+    .controles {
+      background: #151c3d;
+      margin: 15px auto;
+      padding: 15px;
+      max-width: 800px;
+      border-radius: 10px;
+    }
+    button {
+      background: #ffd166;
+      border: none;
+      padding: 8px 14px;
+      margin: 4px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover { background: #ffb703; }
+    label { margin: 0 8px; }
+    #contenedor {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 900px;
+      margin: auto;
+    }
+    .planeta {
+      width: 230px;
+      margin: 10px;
+      padding: 15px;
+      background: #1d2750;
+      border: 2px solid transparent;
+      border-radius: 12px;
+    }
+    .planeta h2 { margin-top: 0; font-size: 20px; }
+    .rocoso h2 { color: #f4a261; }
+    .gaseoso h2 { color: #8ecae6; }
+    .resaltado { border-color: #ffd166; background: #2b3a78; }
+    #resultado { padding: 15px; min-height: 25px; color: #ffd166; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 id="titulo">Explorando el Sistema Solar</h1>
+    <p>Conoce algunos de los planetas que giran alrededor del Sol.</p>
+  </header>
+
+  <section class="controles">
+    <button id="btnTitulo">Cambiar título</button>
+    <button id="btnResaltar">Resaltar planetas</button>
+    <button id="btnParrafos">Contar párrafos</button>
+    <button id="btnNombres">Listar nombres</button>
+    <p>Filtrar por tipo:</p>
+    <label><input type="radio" name="filtro" value="todos" checked> Todos</label>
+    <label><input type="radio" name="filtro" value="rocoso"> Rocosos</label>
+    <label><input type="radio" name="filtro" value="gaseoso"> Gaseosos</label>
+  </section>
+
+  <div id="resultado">Aquí aparecerán los resultados.</div>
+
+  <main id="contenedor">
+    <article class="planeta rocoso">
+      <h2>Mercurio</h2>
+      <p>El planeta más cercano al Sol y el más pequeño del sistema.</p>
+    </article>
+    <article class="planeta rocoso">
+      <h2>Tierra</h2>
+      <p>Nuestro hogar, el único planeta con vida conocida.</p>
+    </article>
+    <article class="planeta rocoso">
+      <h2>Marte</h2>
+      <p>El planeta rojo, famoso por su polvo de óxido de hierro.</p>
+    </article>
+    <article class="planeta gaseoso">
+      <h2>Júpiter</h2>
+      <p>El gigante del sistema solar, con una enorme tormenta llamada Gran Mancha Roja.</p>
+    </article>
+    <article class="planeta gaseoso">
+      <h2>Saturno</h2>
+      <p>Conocido por sus espectaculares anillos de hielo y roca.</p>
+    </article>
+    <article class="planeta gaseoso">
+      <h2>Neptuno</h2>
+      <p>El planeta más lejano, frío y con vientos muy veloces.</p>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

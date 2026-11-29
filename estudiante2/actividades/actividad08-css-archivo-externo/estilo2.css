@@ -1,0 +1,52 @@
+[href]{
+    color: rgb(230, 229, 236);
+    background-color: deepskyblue;
+}
+#producto1{
+    color: crimson;
+    background-color: rgb(228, 176, 186);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: medium; /*tamaño de texto */
+  font-style: italic; /*cursiva */
+  font-weight: bold; /* negrita*/
+}
+#descrip1{
+    color: coral;
+    background-color: rgb(228, 176, 186);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: medium; /*tamaño de texto */
+  font-style: italic; /*cursiva */
+  font-weight: bold; /* negrita*/
+}
+#producto2{
+ color: aquamarine;
+ background-color: cornflowerblue;
+ font-family: cursive;
+ font-size: medium;
+ font-style: initial;
+ font-weight: normal;
+}
+#descrip2{
+    color: cadetblue;
+    background-color: aquamarine;
+ font-family: cursive;
+ font-size: medium;
+ font-style: initial;
+ font-weight: normal;
+}
+#producto3{
+    color: darkgoldenrod;
+    background-color: blanchedalmond;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ font-size: medium;
+ font-style: initial;
+ font-weight: normal;
+}
+#descrip3{
+    color: chocolate;
+    background-color: bisque;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ font-size: medium;
+ font-style: initial;
+ font-weight: normal;
+}
