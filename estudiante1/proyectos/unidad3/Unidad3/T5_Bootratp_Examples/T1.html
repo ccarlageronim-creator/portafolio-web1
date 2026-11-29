@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Álbum visual inspirado en las galletas de Crumbl Cookie.">
+  <title>Cookie Album | Crumbl Cookie</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --rosa: #f5dce0;
+      --rosa-oscuro: #8d4552;
+      --crema: #fffaf3;
+      --chocolate: #382b29;
+    }
+
+    body {
+      background: var(--crema);
+      color: var(--chocolate);
+    }
+
+    .barra-album {
+      background: var(--chocolate);
+    }
+
+    .marca {
+      color: #fff8f0;
+      letter-spacing: .08em;
+    }
+
+    .portada {
+      background: var(--rosa);
+    }
+
+    .portada h1 {
+      color: var(--chocolate);
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      font-weight: 800;
+      letter-spacing: -.04em;
+    }
+
+    .etiqueta {
+      color: var(--rosa-oscuro);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .tarjeta-sabor {
+      border: 1px solid #eee4da;
+      border-radius: 1rem;
+      background: #fff;
+      box-shadow: 0 .5rem 1.5rem rgba(56, 43, 41, .07);
+      overflow: hidden;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .tarjeta-sabor:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 .8rem 2rem rgba(56, 43, 41, .13);
+    }
+
+    .tarjeta-sabor img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .sabor {
+      color: var(--rosa-oscuro);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .btn-album {
+      border-color: var(--chocolate);
+      color: var(--chocolate);
+    }
+
+    .btn-album:hover,
+    .btn-album:focus {
+      background: var(--chocolate);
+      color: #fff;
+    }
+
+    footer {
+      background: var(--chocolate);
+      color: rgba(255, 255, 255, .75);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="barra-album">
+    <nav class="container d-flex justify-content-center py-3" aria-label="Encabezado del álbum">
+      <a class="marca fw-bold text-decoration-none" href="#inicio">CRUMBL COOKIE <span aria-hidden="true">•</span> COOKIE ALBUM</a>
+    </nav>
+  </header>
+  
+  <main id="inicio">
+    <section class="container py-5" aria-labelledby="titulo-galeria">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+        <div>
+          <p class="etiqueta mb-1">Galería</p>
+        </div>
+      </div>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <article class="card tarjeta-sabor h-100">
+            <img src="photo-1499636136210-6f4ee915583e.avif"
+              alt="Galletas doradas con chispas de chocolate" loading="lazy">
+            <div class="card-body p-4">
+              <p class="sabor mb-2">El clásico</p>
+              <h3 class="h5">Chispas de chocolate</h3>
+              <p class="card-text text-body-secondary mb-3">Bordes doraditos, centro suave y chocolate en cada mordida.</p>
+              <button class="btn btn-sm btn-album rounded-pill px-3" type="button" disabled>Favorita de siempre</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card tarjeta-sabor h-100">
+            <img src="galletas2.avif"
+              alt="Galletas recién horneadas sobre una bandeja" loading="lazy">
+            <div class="card-body p-4">
+              <p class="sabor mb-2">Recién horneada</p>
+              <h3 class="h5">Doble chocolate</h3>
+              <p class="card-text text-body-secondary mb-3">Una idea intensa y tierna para quienes nunca tienen suficiente cacao.</p>
+              <button class="btn btn-sm btn-album rounded-pill px-3" type="button" disabled>Chocolate extra</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card tarjeta-sabor h-100">
+            <img src="galletas3.avif"
+              alt="Postre de chocolate con una textura suave" loading="lazy">
+            <div class="card-body p-4">
+              <p class="sabor mb-2">Para compartir</p>
+              <h3 class="h5">Brownie de chocolate</h3>
+              <p class="card-text text-body-secondary mb-3">Inspirado en el sabor intenso de un brownie recién salido del horno.</p>
+              <button class="btn btn-sm btn-album rounded-pill px-3" type="button" disabled>Un clásico intenso</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card tarjeta-sabor h-100">
+            <img src="galletas4.avif"
+              alt="Pastel decorado con crema" loading="lazy">
+            <div class="card-body p-4">
+              <p class="sabor mb-2">Un toque dulce</p>
+              <h3 class="h5">Frosting de vainilla</h3>
+              <p class="card-text text-body-secondary mb-3">Una combinación suave, cremosa y llena de color para la galería.</p>
+              <button class="btn btn-sm btn-album rounded-pill px-3" type="button" disabled>Suave y cremosita</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card tarjeta-sabor h-100">
+            <img src="galletas5.avif"
+              alt="Galletas caseras decoradas" loading="lazy">
+            <div class="card-body p-4">
+              <p class="sabor mb-2">Dulce y crujiente</p>
+              <h3 class="h5">Azúcar y canela</h3>
+              <p class="card-text text-body-secondary mb-3">Notas cálidas de canela en una galleta perfecta para la merienda.</p>
+              <button class="btn btn-sm btn-album rounded-pill px-3" type="button" disabled>Un abrazo dulce</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

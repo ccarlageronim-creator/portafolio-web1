@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Práctica HTML: listas, imágenes y enlaces</title>
+</head>
+<body>
+  <header id="inicio">
+    <h1>Práctica de HTML</h1>
+    <p>Ejercicios con listas, imágenes y enlaces.</p>
+    <nav aria-label="Secciones de la práctica">
+      <a href="#listas">Listas</a> |
+      <a href="#imagenes">Imágenes</a> |
+      <a href="#enlaces">Enlaces</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="listas">
+      <h2>Listas</h2>
+      <h3>Lista desordenada</h3>
+      <ul>
+        <li>Elemento 1</li>
+        <li>Elemento 2</li>
+      </ul>
+      <h3>Lista ordenada</h3>
+      <ol>
+        <li>Elemento 1</li>
+        <li>Elemento 2</li>
+      </ol>
+      <h3>Menú de ejemplo</h3>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#imagenes">Servicios</a></li>
+        <li><a href="#enlaces">Productos</a></li>
+        <li><a href="#enlaces">Ayuda</a></li>
+      </ul>
+    </section>
+
+    <section id="imagenes">
+      <h2>Imágenes</h2>
+      <figure>
+        <img src="../../assets/evidencias-unidad2/perro-salchicha.jpg" alt="Perro salchicha" width="500" loading="lazy">
+        <figcaption>Imagen local: perro salchicha.</figcaption>
+      </figure>
+      <figure>
+        <img src="../../assets/evidencias-unidad2/milanesa.webp" alt="Milanesa con papas" width="300" loading="lazy">
+        <figcaption>Imagen local: milanesa.</figcaption>
+      </figure>
+      <figure>
+        <img src="../../assets/evidencias-unidad2/perro-caricatura.jpg" alt="Ilustración de un perro salchicha" width="500" loading="lazy">
+        <figcaption>Imagen local: ilustración de perro salchicha.</figcaption>
+      </figure>
+      <figure>
+        <img src="../../assets/evidencias-unidad2/vallegrande.jpg" alt="Paisaje urbano de Vallegrande" width="650" loading="lazy">
+        <figcaption>Imagen local: Vallegrande.</figcaption>
+      </figure>
+    </section>
+
+    <section id="enlaces">
+      <h2>Enlaces</h2>
+      <p><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Visitar Facebook</a></p>
+      <p><a href="https://www.macor.com.bo/" target="_blank" rel="noopener noreferrer">Visitar tienda</a></p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallinario | Razas de gallinas</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --verde-granja: #344d35;
+      --verde-oscuro: #263b29;
+      --crema: #fff9ed;
+      --dorado: #d8a84e;
+    }
+
+    body {
+      background-color: var(--crema);
+      color: #30352d;
+    }
+
+    .navbar-gallinario {
+      background-color: var(--verde-granja);
+      box-shadow: 0 3px 12px rgba(38, 59, 41, .18);
+    }
+
+    .navbar-gallinario .navbar-brand {
+      color: #fff4cf;
+      letter-spacing: .04em;
+    }
+
+    .navbar-gallinario .nav-link {
+      color: rgba(255, 255, 255, .85);
+      transition: color .2s ease;
+    }
+
+    .navbar-gallinario .nav-link:hover,
+    .navbar-gallinario .nav-link:focus,
+    .navbar-gallinario .nav-link.active {
+      color: #fff4cf;
+    }
+
+    .navbar-gallinario .dropdown-menu {
+      border: 0;
+      border-radius: .75rem;
+      box-shadow: 0 8px 24px rgba(38, 59, 41, .16);
+    }
+
+    .navbar-gallinario .dropdown-item:focus,
+    .navbar-gallinario .dropdown-item:hover {
+      background-color: #f3ead5;
+      color: var(--verde-oscuro);
+    }
+
+    .navbar-gallinario .navbar-toggler {
+      border-color: rgba(255, 255, 255, .35);
+    }
+
+    main {
+      padding-top: 2rem;
+    }
+
+    #carruselGallinas {
+      max-width: 1100px;
+      margin: 0 auto;
+      overflow: hidden;
+      border-radius: 1rem;
+      background-color: var(--verde-oscuro);
+      box-shadow: 0 12px 30px rgba(38, 59, 41, .18);
+    }
+
+    #carruselGallinas .carousel-item img {
+      width: 100%;
+      height: clamp(280px, 52vw, 560px);
+      object-fit: cover;
+      object-position: center;
+    }
+
+    #carruselGallinas .carousel-indicators [data-bs-target] {
+      width: 11px;
+      height: 11px;
+      border: 0;
+      border-radius: 50%;
+    }
+
+    #titulo-comparacion {
+      color: var(--verde-oscuro);
+      font-weight: 700;
+    }
+
+    #titulo-comparacion::after {
+      display: block;
+      width: 4rem;
+      height: 4px;
+      margin-top: .75rem;
+      border-radius: 2px;
+      background-color: var(--dorado);
+      content: "";
+    }
+
+    .tabla-razas {
+      border: 1px solid #e7dfcf;
+      border-radius: .85rem;
+      background-color: #fff;
+      box-shadow: 0 8px 24px rgba(38, 59, 41, .08);
+    }
+
+    .tabla-razas table {
+      margin-bottom: 0;
+    }
+
+    .tabla-razas caption {
+      padding: 1rem 1rem .5rem;
+      color: #687064;
+    }
+
+    .tabla-razas thead th {
+      padding: 1rem;
+      background-color: var(--verde-granja);
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    .tabla-razas tbody th,
+    .tabla-razas tbody td {
+      padding: 1rem;
+    }
+
+    .tabla-razas tbody th {
+      color: var(--verde-oscuro);
+      white-space: nowrap;
+    }
+
+    .tabla-razas tbody tr:hover > * {
+      --bs-table-bg-state: #f5f0e3;
+    }
+
+    .seccion-contacto {
+      background-color: #f3ead5;
+    }
+
+    .tarjeta-contacto {
+      border: 1px solid #e7dfcf;
+      border-radius: .85rem;
+      background-color: #fff;
+      box-shadow: 0 8px 24px rgba(38, 59, 41, .08);
+    }
+
+    .btn-granja {
+      border-color: var(--verde-granja);
+      background-color: var(--verde-granja);
+      color: #fff;
+    }
+
+    .btn-granja:hover,
+    .btn-granja:focus {
+      border-color: var(--verde-oscuro);
+      background-color: var(--verde-oscuro);
+      color: #fff;
+    }
+
+    .footer-gallinario {
+      background-color: var(--verde-oscuro);
+      color: rgba(255, 255, 255, .8);
+    }
+
+    .footer-gallinario h2 {
+      color: #fff4cf;
+    }
+
+    .footer-gallinario a {
+      color: #fff4cf;
+      text-decoration: none;
+    }
+
+    .footer-gallinario a:hover,
+    .footer-gallinario a:focus {
+      text-decoration: underline;
+    }
+
+    #orpington,
+    #leghorn,
+    #cochinchina,
+    #wyandotte,
+    #australorp {
+      scroll-margin-top: 1rem;
+    }
+
+    @media (max-width: 575.98px) {
+      main {
+        padding-top: 1rem;
+      }
+
+      #carruselGallinas {
+        border-radius: .5rem;
+      }
+
+      .tabla-razas tbody th,
+      .tabla-razas tbody td {
+        padding: .75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="inicio">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-gallinario" aria-label="Navegación principal">
+      <div class="container">
+        <div class="row w-100 align-items-center">
+          <div class="col-12">
+            <div class="d-flex flex-wrap align-items-center">
+              <a class="navbar-brand fw-bold me-auto" href="#inicio">GALLINAS y GALLOS</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                aria-expanded="false" aria-label="Abrir o cerrar el menú">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button"
+                      data-bs-toggle="dropdown" aria-expanded="false">Razas</a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="#orpington">Orpington</a></li>
+                      <li><a class="dropdown-item" href="#leghorn">Leghorn</a></li>
+                      <li><a class="dropdown-item" href="#cochinchina">Cochinchina</a></li>
+                      <li><a class="dropdown-item" href="#wyandotte">Wyandotte</a></li>
+                      <li><a class="dropdown-item" href="#australorp">Australorp</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#contacto">Contacto</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-label="Galería de razas de gallinas">
+      <div id="carruselGallinas" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carruselGallinas" data-bs-slide-to="0"
+            class="active" aria-current="true" aria-label="Imagen 1"></button>
+          <button type="button" data-bs-target="#carruselGallinas" data-bs-slide-to="1"
+            aria-label="Imagen 2"></button>
+          <button type="button" data-bs-target="#carruselGallinas" data-bs-slide-to="2"
+            aria-label="Imagen 3"></button>
+          <button type="button" data-bs-target="#carruselGallinas" data-bs-slide-to="3"
+            aria-label="Imagen 4"></button>
+          <button type="button" data-bs-target="#carruselGallinas" data-bs-slide-to="4"
+            aria-label="Imagen 5"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/orpington.webp" class="d-block w-100" alt="Gallina de raza Orpington">
+          </div>
+          <div class="carousel-item">
+            <img src="img/leghorn.jpg" class="d-block w-100" alt="Gallina de raza Leghorn">
+          </div>
+          <div class="carousel-item">
+            <img src="img/cochinchina.jpg" class="d-block w-100" alt="Gallina de raza Cochinchina">
+          </div>
+          <div class="carousel-item">
+            <img src="img/wyandotte.webp" class="d-block w-100" alt="Gallina de raza Wyandotte">
+          </div>
+          <div class="carousel-item">
+            <img src="img/australorp.webp" class="d-block w-100" alt="Gallina de raza Australorp">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carruselGallinas"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carruselGallinas"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="container py-5" aria-labelledby="titulo-comparacion">
+      <div class="row">
+        <div class="col-12">
+          <h2 id="titulo-comparacion">Alimentación y popularidad de las razas</h2>
+          <p>Comparación orientativa para gallinas adultas. El consumo cambia según el peso,
+            la edad, la puesta, el clima y el tipo de alimento.</p>
+          <div class="table-responsive tabla-razas">
+            <table class="table table-striped table-hover align-middle">
+              <caption class="caption-top">Consumo diario aproximado de alimento completo y usos habituales.</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Raza</th>
+                  <th scope="col">Alimento por día (aprox.)</th>
+                  <th scope="col">¿Quiénes suelen comprarla?</th>
+                  <th scope="col">Dato destacado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr id="orpington">
+                  <th scope="row">Orpington</th>
+                  <td>120–150 g</td>
+                  <td>Quienes buscan una gallina dócil y ornamental o de doble propósito.</td>
+                  <td>Por su tamaño, puede consumir más que una raza liviana.</td>
+                </tr>
+                <tr id="leghorn">
+                  <th scope="row">Leghorn</th>
+                  <td>100–120 g</td>
+                  <td>Quienes priorizan la producción de huevos.</td>
+                  <td>Es liviana y se caracteriza por su buena postura.</td>
+                </tr>
+                <tr id="cochinchina">
+                  <th scope="row">Cochinchina</th>
+                  <td>120–150 g</td>
+                  <td>Quienes prefieren razas ornamentales y de temperamento tranquilo.</td>
+                  <td>Junto con la Orpington, puede estar entre las de mayor consumo por su tamaño.</td>
+                </tr>
+                <tr id="wyandotte">
+                  <th scope="row">Wyandotte</th>
+                  <td>110–130 g</td>
+                  <td>Quienes buscan una raza vistosa, resistente y de doble propósito.</td>
+                  <td>Se cría tanto por sus huevos como por su apariencia.</td>
+                </tr>
+                <tr id="australorp">
+                  <th scope="row">Australorp</th>
+                  <td>110–130 g</td>
+                  <td>Quienes buscan una gallina de patio trasero y buena ponedora.</td>
+                  <td>Es apreciada por su postura y carácter generalmente tranquilo.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small text-secondary mb-0">La popularidad varía según el país y la disponibilidad local; no representa un ranking de ventas. Ofrece siempre agua limpia y alimento adecuado para la edad y etapa de puesta.</p>
+        </div>
+      </div>
+    </section>
+  <section class="seccion-contacto py-5" id="contacto" aria-labelledby="titulo-contacto">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+          <div class="tarjeta-contacto p-4 p-md-5">
+            <h2 class="h3 mb-2" id="titulo-contacto">Contáctanos</h2>
+            <p class="text-secondary mb-4">¿Tienes alguna consulta sobre las razas? Escríbenos.</p>
+            <form action="mailto:gqc6003716@est.univalle.edu" method="post" enctype="text/plain">
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="nombre">Nombre</label>
+                  <input class="form-control" type="text" id="nombre" name="nombre"
+                    autocomplete="name" required>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="correo">Correo electrónico</label>
+                  <input class="form-control" type="email" id="correo" name="correo"
+                    autocomplete="email" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="asunto">Asunto</label>
+                  <select class="form-select" id="asunto" name="asunto" required>
+                    <option value="" selected disabled>Selecciona un tema</option>
+                    <option value="razas">Información sobre razas</option>
+                    <option value="alimentacion">Alimentación</option>
+                    <option value="otro">Otro</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="mensaje">Mensaje</label>
+                  <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-granja" type="submit">Enviar consulta</button>
+                </div>
+              </div>
+            </form>
+            <p class="small text-secondary mt-3 mb-0">gqc6003716@est.univalle.edu</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer-gallinario py-4">
+    <div class="container">
+      <div class="row g-4">
+        <section class="col-12 col-md-4" aria-labelledby="footer-sitio">
+          <h2 class="h5" id="footer-sitio">Gallinas y Gallos</h2>
+          <p class="mb-0">Información y cuidados para conocer distintas razas de gallinas.</p>
+        </section>
+        <nav class="col-12 col-md-4" aria-label="Enlaces del pie de página">
+          <h2 class="h5">Enlaces</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="#inicio">Volver al inicio</a></li>
+            <li><a href="#carruselGallinas">Galería de imágenes</a></li>
+            <li><a href="#titulo-comparacion">Tabla de razas</a></li>
+            <li><a href="#contacto">Formulario de contacto</a></li>
+          </ul>
+        </nav>
+        <section class="col-12 col-md-4" aria-labelledby="footer-datos">
+          <h2 class="h5" id="footer-datos">Contacto y estudiante</h2>
+          <address class="mb-0">
+            Estudiante: <strong>Cecilia Geronimo</strong><br>
+            Correo: <a href="mailto:gqc6003716@est.univalle.edu">gqc6003716@est.univalle.edu</a>
+          </address>
+        </section>
+      </div>
+      <hr class="border-light opacity-25 my-4">
+      <p class="small text-center mb-0">&copy; 2026 Gallinas y Gallos. Proyecto educativo.</p>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
