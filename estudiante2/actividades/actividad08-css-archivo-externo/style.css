@@ -1,0 +1,15 @@
+h2{
+    color: aquamarine;
+    background-color: coral;
+}
+#parrafo1{
+    color: darkcyan;
+  font-family: fantasy;
+  font-size: medium; /*tamaño de texto */
+  font-style: italic; /*cursiva */
+  font-weight: bold; /* negrita*/
+}
+span{
+    color: darkolivegreen;
+    background-color: rgb(192, 196, 185);
+}

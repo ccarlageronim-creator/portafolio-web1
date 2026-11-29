@@ -1,0 +1,48 @@
+/* Restaura la apariencia estándar de Bootstrap (colores y tipografía por defecto)
+   sobre el Bootstrap local, para que estas páginas se vean como en la práctica. */
+:root{
+  --bs-body-font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans","Liberation Sans",Arial,sans-serif;
+  --bs-body-color:#212529; --bs-heading-color:inherit;
+  --bs-primary:#0d6efd; --bs-secondary:#6c757d; --bs-success:#198754; --bs-danger:#dc3545;
+  --bs-warning:#ffc107; --bs-info:#0dcaf0; --bs-light:#f8f9fa; --bs-dark:#212529;
+  --bs-primary-rgb:13,110,253; --bs-success-rgb:25,135,84; --bs-info-rgb:13,202,240;
+  --bs-link-color:#0d6efd; --bs-link-color-rgb:13,110,253; --bs-link-hover-color:#0a58ca;
+}
+h1,h2,h3,h4,h5,h6,.h1,.h2,.h3,.h4,.h5,.h6{color:inherit;font-weight:500}
+.card-title,.card-text{color:inherit}
+.btn{--bs-btn-border-radius:.375rem;background-image:none;box-shadow:none;text-shadow:none;border:var(--bs-btn-border-width) solid var(--bs-btn-border-color)}
+.btn-primary{--bs-btn-color:#fff;--bs-btn-bg:#0d6efd;--bs-btn-border-color:#0d6efd;--bs-btn-hover-bg:#0b5ed7;--bs-btn-hover-border-color:#0a58ca;--bs-btn-hover-color:#fff;--bs-btn-active-bg:#0a58ca;--bs-btn-active-border-color:#0a53be}
+.btn-secondary{--bs-btn-color:#fff;--bs-btn-bg:#6c757d;--bs-btn-border-color:#6c757d;--bs-btn-hover-bg:#5c636a;--bs-btn-hover-border-color:#565e64;--bs-btn-hover-color:#fff}
+.btn-success{--bs-btn-color:#fff;--bs-btn-bg:#198754;--bs-btn-border-color:#198754;--bs-btn-hover-bg:#157347;--bs-btn-hover-border-color:#146c43;--bs-btn-hover-color:#fff}
+.btn-danger{--bs-btn-color:#fff;--bs-btn-bg:#dc3545;--bs-btn-border-color:#dc3545;--bs-btn-hover-bg:#bb2d3b;--bs-btn-hover-border-color:#b02a37;--bs-btn-hover-color:#fff}
+.btn-warning{--bs-btn-color:#000;--bs-btn-bg:#ffc107;--bs-btn-border-color:#ffc107;--bs-btn-hover-bg:#ffca2c;--bs-btn-hover-border-color:#ffc720;--bs-btn-hover-color:#000}
+.btn-info{--bs-btn-color:#000;--bs-btn-bg:#0dcaf0;--bs-btn-border-color:#0dcaf0;--bs-btn-hover-bg:#31d2f2;--bs-btn-hover-border-color:#25cff2;--bs-btn-hover-color:#000}
+.btn-light{--bs-btn-color:#000;--bs-btn-bg:#f8f9fa;--bs-btn-border-color:#f8f9fa;--bs-btn-hover-bg:#d3d4d5;--bs-btn-hover-border-color:#c6c7c8;--bs-btn-hover-color:#000}
+.btn-dark{--bs-btn-color:#fff;--bs-btn-bg:#212529;--bs-btn-border-color:#212529;--bs-btn-hover-bg:#424649;--bs-btn-hover-border-color:#373b3e;--bs-btn-hover-color:#fff}
+.btn-link{--bs-btn-color:#0d6efd;--bs-btn-hover-color:#0a58ca;--bs-btn-bg:transparent;--bs-btn-border-color:transparent;border-color:transparent}
+.bg-success{background-color:#198754!important}
+.table-success{--bs-table-bg:#d1e7dd;--bs-table-color:#000;--bs-table-border-color:#bcd0c7;--bs-table-striped-bg:#c7dbd2;--bs-table-striped-color:#000}
+.table>:not(caption)>*>*{color:inherit}
+.table thead th{color:inherit}
+.navbar{--bs-navbar-brand-color:rgba(0,0,0,.9);--bs-navbar-color:rgba(0,0,0,.65);--bs-navbar-hover-color:rgba(0,0,0,.8);--bs-navbar-active-color:rgba(0,0,0,.9)}
+.card{--bs-card-border-color:rgba(0,0,0,.175);--bs-card-border-radius:.375rem}
+.card-img-top{border-radius:calc(.375rem - 1px) calc(.375rem - 1px) 0 0}
+.btn-secondary{color:#fff!important}
+
+/* Cartelera */
+html{scroll-behavior:smooth}
+.carousel-caption{background:rgba(0,0,0,.55);border-radius:.5rem;padding:.75rem 1rem;bottom:2rem}
+.carousel-caption h2{font-size:1.6rem;margin-bottom:.25rem}
+.carousel-caption p{margin-bottom:0}
+footer h3{font-size:1.15rem;color:#fff}
+footer address{margin-bottom:0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.navbar{background-image:none}
+.bg-dark{background-color:#212529!important}
+.navbar.navbar-dark{--bs-navbar-brand-color:#fff;--bs-navbar-brand-hover-color:#fff;--bs-navbar-color:rgba(255,255,255,.65);--bs-navbar-hover-color:rgba(255,255,255,.85);--bs-navbar-active-color:#fff}
+.navbar-dark .navbar-brand{font-weight:600}
+.table-dark{--bs-table-bg:#212529;--bs-table-color:#fff;background-image:none}
+.table>thead.table-dark>tr>th{color:#fff}
+.bg-light{background-color:#f8f9fa!important}
+.text-muted{color:#6c757d!important}
+#estrenos .card,#estrenos .card *{color:#212529}

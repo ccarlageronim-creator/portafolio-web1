@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deivy Alfredo Perez Rojas | Portafolio de Programación Web 1</title>
+  <meta name="description" content="Portafolio de Deivy Alfredo Perez Rojas con las actividades de Programación Web 1 en Univalle Santa Cruz.">
+
+  <!-- Bootstrap en local -->
+  <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+  <!-- Mis estilos (después de Bootstrap) -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <a class="saltar" href="#actividades">Saltar a las actividades</a>
+
+  <!-- Menú -->
+  <nav class="navbar navbar-expand-md fixed-top barra" data-bs-theme="dark">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio">
+        <span class="marca-disco" aria-hidden="true"></span>
+        Deivy Perez
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+              aria-label="Abrir el menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#actividades">Actividades</a></li>
+          <li class="nav-item mt-2 mt-md-0">
+            <a class="btn-borde" href="../index.html">Portafolio del grupo</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Portada -->
+  <header class="portada" id="inicio">
+    <div class="container">
+      <div class="row align-items-center gy-5 gx-lg-5">
+
+        <div class="col-lg-7 order-2 order-lg-1">
+          <p class="saludo" id="saludo" aria-hidden="true" lang="es">Hola</p>
+          <h1 class="nombre">
+            <span>Deivy</span>
+            <span>Alfredo</span>
+            <span>Perez Rojas</span>
+          </h1>
+          <p class="resumen">
+            Estudio Ingeniería en Sistemas Informáticos en Univalle Santa Cruz.
+            Aquí reúno lo que hice en Programación Web 1: investigaciones,
+            informes y mis primeras páginas en HTML.
+          </p>
+          <div class="acciones">
+            <a class="btn-sol" href="#actividades">Ver actividades</a>
+            <a class="btn-borde" href="https://github.com/Alfredo597" target="_blank" rel="noopener">Mi GitHub</a>
+          </div>
+        </div>
+
+        <div class="col-lg-5 order-1 order-lg-2">
+          <figure class="retrato">
+            <span class="disco" aria-hidden="true"></span>
+            <img src="img/perfil.jpg" alt="Foto de Deivy Alfredo Perez Rojas" width="800" height="1000">
+          </figure>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Sobre mí -->
+    <section class="seccion" id="sobre-mi">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-4">
+            <h2 class="titulo-seccion">Sobre mí</h2>
+          </div>
+          <div class="col-lg-8">
+            <p class="texto-grande">
+              Soy reservado al principio y muy sociable cuando hay confianza.
+              Me gustan el razonamiento y la lógica para entender problemas,
+              y por eso me gusta tanto la programación.
+            </p>
+            <dl class="datos">
+              <div>
+                <dt>Idiomas</dt>
+                <dd>Español. Estoy aprendiendo inglés y el próximo año empiezo con chino.</dd>
+              </div>
+              <div>
+                <dt>Música</dt>
+                <dd>Me gusta escucharla.</dd>
+              </div>
+              <div>
+                <dt>Carrera</dt>
+                <dd>Ingeniería en Sistemas Informáticos, Univalle Santa Cruz.</dd>
+              </div>
+              <div>
+                <dt>Materia</dt>
+                <dd>Programación Web 1, con el Ing. Edwin Aguilar Verduguez.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Actividades -->
+    <section class="seccion" id="actividades">
+      <div class="container">
+        <h2 class="titulo-seccion">Actividades del semestre</h2>
+        <p class="bajada">
+          Ordenadas por fecha de entrega. Elige una para ver su captura y abrir la vista previa.
+        </p>
+
+        <div class="row gy-5 gx-lg-5 mt-0">
+
+          <div class="col-lg-7">
+
+            <h3 class="unidad">Unidad 1</h3>
+            <ol class="tracklist">
+              <li>
+                <a class="track" href="actividades/actividad01-internet-y-web/index.html"
+                   data-img="actividades/actividad01-internet-y-web/img/captura.png"
+                   data-titulo="Internet y web"
+                   data-meta="Unidad 1. Entrega: 13 de agosto de 2026"
+                   data-desc="Direcciones IP de 15 páginas con el comando ping, sistemas web, navegadores poco conocidos y tipos de páginas web.">
+                  <span class="num">01</span>
+                  <span class="info">
+                    <span class="nombre-act">Internet y web</span>
+                    <span class="breve">Direcciones IP con ping, sistemas web, navegadores y tipos de páginas.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-08-13">13 ago 2026</time>
+                  <img class="mini" src="actividades/actividad01-internet-y-web/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad02-lenguajes-de-programacion/index.html"
+                   data-img="actividades/actividad02-lenguajes-de-programacion/img/captura.png"
+                   data-titulo="Lenguajes de programación"
+                   data-meta="Unidad 1. Entrega: 18 de agosto de 2026"
+                   data-desc="Características, ventajas, desventajas y ejemplos de código de los lenguajes y herramientas del frontend, de HTML a Angular.">
+                  <span class="num">02</span>
+                  <span class="info">
+                    <span class="nombre-act">Lenguajes de programación</span>
+                    <span class="breve">Diez lenguajes y herramientas del frontend, con ejemplos de código.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-08-18">18 ago 2026</time>
+                  <img class="mini" src="actividades/actividad02-lenguajes-de-programacion/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad03-servidor-web/index.html"
+                   data-img="actividades/actividad03-servidor-web/img/captura.png"
+                   data-titulo="Tipos de servidores: servidor web"
+                   data-meta="Unidad 1. Entrega: 20 de agosto de 2026"
+                   data-desc="Informe, diapositivas y video sobre el servidor web: protocolos, software, instalación de Apache, seguridad y aplicaciones.">
+                  <span class="num">03</span>
+                  <span class="info">
+                    <span class="nombre-act">Tipos de servidores: servidor web</span>
+                    <span class="breve">Informe, diapositivas y video sobre el servidor web.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-08-20">20 ago 2026</time>
+                  <img class="mini" src="actividades/actividad03-servidor-web/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad04-resolucion-de-cuestionarios/index.html"
+                   data-img="actividades/actividad04-resolucion-de-cuestionarios/img/captura.png"
+                   data-titulo="Resolución de cuestionarios"
+                   data-meta="Unidad 1. Entrega: 27 de agosto de 2026"
+                   data-desc="Respuestas a las preguntas de los grupos de exposición sobre nueve tipos de servidores, con carátula.">
+                  <span class="num">04</span>
+                  <span class="info">
+                    <span class="nombre-act">Resolución de cuestionarios</span>
+                    <span class="breve">Preguntas de los grupos de exposición sobre servidores.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-08-27">27 ago 2026</time>
+                  <img class="mini" src="actividades/actividad04-resolucion-de-cuestionarios/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+            </ol>
+
+            <h3 class="unidad">Unidad 2</h3>
+            <ol class="tracklist">
+              <li>
+                <a class="track" href="actividades/actividad05-html-practica-1/index.html"
+                   data-img="actividades/actividad05-html-practica-1/img/captura.png"
+                   data-titulo="HTML Práctica 1"
+                   data-meta="Unidad 2. Entrega: 31 de agosto de 2026"
+                   data-desc="Mi primera página en HTML: listas, imágenes locales y enlaces de texto y de imagen.">
+                  <span class="num">05</span>
+                  <span class="info">
+                    <span class="nombre-act">HTML Práctica 1</span>
+                    <span class="breve">Listas, imágenes locales y enlaces.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-08-31">31 ago 2026</time>
+                  <img class="mini" src="actividades/actividad05-html-practica-1/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad06-practica-forms/index.html"
+                   data-img="actividades/actividad06-practica-forms/img/captura.png"
+                   data-titulo="Práctica de formularios"
+                   data-meta="Unidad 2. Entrega: 11 de septiembre de 2026"
+                   data-desc="Formulario de registro en HTML con todos los tipos de input: texto, contraseña, fecha, color, archivo, control deslizante y botones.">
+                  <span class="num">06</span>
+                  <span class="info">
+                    <span class="nombre-act">Práctica de formularios</span>
+                    <span class="breve">Formulario con todos los tipos de input de HTML.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-09-11">11 sep 2026</time>
+                  <img class="mini" src="actividades/actividad06-practica-forms/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad07-css-y-style/index.html"
+                   data-img="actividades/actividad07-css-y-style/img/captura.png"
+                   data-titulo="CSS y style"
+                   data-meta="Unidad 2. Entrega: 14 de septiembre de 2026"
+                   data-desc="Práctica de CSS: seis frases célebres con estilos por clase e id, y una lista de diez lenguajes de programación pintados por tipo.">
+                  <span class="num">07</span>
+                  <span class="info">
+                    <span class="nombre-act">CSS y style</span>
+                    <span class="breve">Frases célebres con estilos por clase e id y una lista de lenguajes.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-09-14">14 sep 2026</time>
+                  <img class="mini" src="actividades/actividad07-css-y-style/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad08-css-archivo-externo/index.html"
+                   data-img="actividades/actividad08-css-archivo-externo/img/captura.png"
+                   data-titulo="CSS: archivo externo y más reglas"
+                   data-meta="Unidad 2. Entrega: 17 de septiembre de 2026"
+                   data-desc="Práctica de CSS con archivos externos: tres productos seleccionados por id con color, fondo, tipo de letra, tamaño, estilo y grosor.">
+                  <span class="num">08</span>
+                  <span class="info">
+                    <span class="nombre-act">CSS: archivo externo y más reglas</span>
+                    <span class="breve">Archivos CSS externos y tres productos con estilos por id.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-09-17">17 sep 2026</time>
+                  <img class="mini" src="actividades/actividad08-css-archivo-externo/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+            </ol>
+
+            <h3 class="unidad">Unidad 3</h3>
+            <ol class="tracklist">
+              <li>
+                <a class="track" href="actividades/actividad09-color-tipografia-iconografia/index.html"
+                   data-img="actividades/actividad09-color-tipografia-iconografia/img/captura.png"
+                   data-titulo="Color, tipografía e iconografía"
+                   data-meta="Unidad 3. Entrega: 24 de septiembre de 2026"
+                   data-desc="Investigación en Word y tres ejemplos en HTML sobre el color, la tipografía y la iconografía en HTML y CSS.">
+                  <span class="num">09</span>
+                  <span class="info">
+                    <span class="nombre-act">Color, tipografía e iconografía</span>
+                    <span class="breve">Investigación en Word y tres ejemplos HTML y CSS.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-09-24">24 sep 2026</time>
+                  <img class="mini" src="actividades/actividad09-color-tipografia-iconografia/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad10-etiquetas-semanticas/index.html"
+                   data-img="actividades/actividad10-etiquetas-semanticas/img/captura.png"
+                   data-titulo="Etiquetas semánticas"
+                   data-meta="Unidad 3. Entrega: 2 de octubre de 2026"
+                   data-desc="Dos páginas con el mismo tipo de contenido: una con etiquetas semánticas de HTML5 y otra hecha solo con divs.">
+                  <span class="num">10</span>
+                  <span class="info">
+                    <span class="nombre-act">Etiquetas semánticas</span>
+                    <span class="breve">Una página con etiquetas semánticas y otra con divs.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-10-02">2 oct 2026</time>
+                  <img class="mini" src="actividades/actividad10-etiquetas-semanticas/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad11-bootstrap-1/index.html"
+                   data-img="actividades/actividad11-bootstrap-1/img/captura.png"
+                   data-titulo="Bootstrap 1"
+                   data-meta="Unidad 3. Entrega: 9 de octubre de 2026"
+                   data-desc="Primera práctica con Bootstrap: grilla para la ficha de una película, y barra de navegación, botones, tabla y tarjetas.">
+                  <span class="num">11</span>
+                  <span class="info">
+                    <span class="nombre-act">Bootstrap 1</span>
+                    <span class="breve">Grilla, barra de navegación, botones, tabla y tarjetas.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-10-09">9 oct 2026</time>
+                  <img class="mini" src="actividades/actividad11-bootstrap-1/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad12-bootstrap-en-local-ia/index.html"
+                   data-img="actividades/actividad12-bootstrap-en-local-ia/img/captura.png"
+                   data-titulo="Bootstrap en local: sitio con IA"
+                   data-meta="Unidad 3. Entrega: 12 de octubre de 2026"
+                   data-desc="Sitio de una cartelera de cine con Bootstrap en local: navbar, carrusel de cinco imágenes, tarjetas, tabla, formulario y pie de página.">
+                  <span class="num">12</span>
+                  <span class="info">
+                    <span class="nombre-act">Bootstrap en local: sitio con IA</span>
+                    <span class="breve">Cartelera de cine con carrusel, tabla y formulario.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-10-12">12 oct 2026</time>
+                  <img class="mini" src="actividades/actividad12-bootstrap-en-local-ia/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad13-bootstrap-examples/index.html"
+                   data-img="actividades/actividad13-bootstrap-examples/img/captura.png"
+                   data-titulo="Bootstrap examples: álbum del café"
+                   data-meta="Unidad 3. Entrega: 15 de octubre de 2026"
+                   data-desc="Ejemplo Album de Bootstrap adecuado al tema del café boliviano, con todos los recursos en local.">
+                  <span class="num">13</span>
+                  <span class="info">
+                    <span class="nombre-act">Bootstrap examples: álbum del café</span>
+                    <span class="breve">Ejemplo Album de Bootstrap con el tema del café boliviano.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-10-15">15 oct 2026</time>
+                  <img class="mini" src="actividades/actividad13-bootstrap-examples/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad14-infografia-bootstrap/index.html"
+                   data-img="actividades/actividad14-infografia-bootstrap/img/captura.png"
+                   data-titulo="Infografía de Bootstrap"
+                   data-meta="Unidad 3. Entrega: 16 de octubre de 2026"
+                   data-desc="Infografía en Canva que resume Bootstrap: cómo usarlo, grillas y responsividad, componentes y ejemplos.">
+                  <span class="num">14</span>
+                  <span class="info">
+                    <span class="nombre-act">Infografía de Bootstrap</span>
+                    <span class="breve">Resumen en Canva de lo visto sobre Bootstrap.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-10-16">16 oct 2026</time>
+                  <img class="mini" src="actividades/actividad14-infografia-bootstrap/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+            </ol>
+
+            <h3 class="unidad">Unidad 4</h3>
+            <ol class="tracklist">
+              <li>
+                <a class="track" href="actividades/actividad15-mas-selectores/index.html"
+                   data-img="actividades/actividad15-mas-selectores/img/captura.png"
+                   data-titulo="Más selectores de JavaScript"
+                   data-meta="Unidad 4. Entrega: 23 de octubre de 2026"
+                   data-desc="Informe y ejemplo práctico con getElementById, getElementsByClassName, getElementsByTagName y getElementsByName.">
+                  <span class="num">15</span>
+                  <span class="info">
+                    <span class="nombre-act">Más selectores de JavaScript</span>
+                    <span class="breve">Informe y ejemplo sobre los selectores del DOM.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-10-23">23 oct 2026</time>
+                  <img class="mini" src="actividades/actividad15-mas-selectores/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad16-manipulando-el-dom/index.html"
+                   data-img="actividades/actividad16-manipulando-el-dom/img/captura.png"
+                   data-titulo="Manipulando el DOM: mi perfil profesional"
+                   data-meta="Unidad 4. Entrega: 5 de noviembre de 2026"
+                   data-desc="Sitio de perfil profesional de seis páginas que cambia contenido, estilos, clases, atributos y elementos con JavaScript, y responde a eventos.">
+                  <span class="num">16</span>
+                  <span class="info">
+                    <span class="nombre-act">Manipulando el DOM: mi perfil</span>
+                    <span class="breve">Sitio de perfil profesional hecho con JavaScript y Bootstrap.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-11-05">5 nov 2026</time>
+                  <img class="mini" src="actividades/actividad16-manipulando-el-dom/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad17-mapa-mental-apis/index.html"
+                   data-img="actividades/actividad17-mapa-mental-apis/img/captura.png"
+                   data-titulo="Mapa mental: consumo de APIs"
+                   data-meta="Unidad 4. Entrega: 9 de noviembre de 2026"
+                   data-desc="Mapa mental hecho a mano sobre API REST, request y response, JSON, fetch con async y await, métodos HTTP y códigos de estado.">
+                  <span class="num">17</span>
+                  <span class="info">
+                    <span class="nombre-act">Mapa mental: consumo de APIs</span>
+                    <span class="breve">Mapa hecho a mano sobre API REST, JSON, fetch y HTTP.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-11-09">9 nov 2026</time>
+                  <img class="mini" src="actividades/actividad17-mapa-mental-apis/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+            </ol>
+
+            <h3 class="unidad">Unidad 5</h3>
+            <ol class="tracklist">
+              <li>
+                <a class="track" href="actividades/actividad18-control-de-versiones/index.html"
+                   data-img="actividades/actividad18-control-de-versiones/img/captura.png"
+                   data-titulo="Control de versiones: Git, GitHub y GitLab"
+                   data-meta="Unidad 5. Entrega: 16 de noviembre de 2026"
+                   data-desc="Mis perfiles en GitHub y GitLab, y una infografía de Git con qué es, características, comandos básicos y trabajo en equipo.">
+                  <span class="num">18</span>
+                  <span class="info">
+                    <span class="nombre-act">Control de versiones: Git y GitHub</span>
+                    <span class="breve">Perfiles de GitHub y GitLab, e infografía de Git.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-11-16">16 nov 2026</time>
+                  <img class="mini" src="actividades/actividad18-control-de-versiones/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad19-repositorio-github/index.html"
+                   data-img="actividades/actividad19-repositorio-github/img/captura.png"
+                   data-titulo="Repositorio en GitHub: manipulando el DOM"
+                   data-meta="Unidad 5. Entrega: 20 de noviembre de 2026"
+                   data-desc="Mi tarea Manipulando el DOM subida a un repositorio público de GitHub, con tres commits hechos desde la terminal.">
+                  <span class="num">19</span>
+                  <span class="info">
+                    <span class="nombre-act">Repositorio en GitHub</span>
+                    <span class="breve">Tres commits y push de mi proyecto a un repositorio público.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-11-20">20 nov 2026</time>
+                  <img class="mini" src="actividades/actividad19-repositorio-github/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad20-trabajo-colaborativo/index.html"
+                   data-img="actividades/actividad20-trabajo-colaborativo/img/captura.png"
+                   data-titulo="Trabajo colaborativo: Servicios Musicales"
+                   data-meta="Unidad 5. Entrega: 23 de noviembre de 2026"
+                   data-desc="Sitio de servicios hecho en pareja en un repositorio de GitHub, con ramas, pull request y merge a main.">
+                  <span class="num">20</span>
+                  <span class="info">
+                    <span class="nombre-act">Trabajo colaborativo</span>
+                    <span class="breve">Sitio en pareja con ramas, pull request y merge en GitHub.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-11-23">23 nov 2026</time>
+                  <img class="mini" src="actividades/actividad20-trabajo-colaborativo/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+              <li>
+                <a class="track" href="actividades/actividad21-alternativas/index.html"
+                   data-img="actividades/actividad21-alternativas/img/captura.png"
+                   data-titulo="Alternativas a Git y a GitHub"
+                   data-meta="Unidad 5. Entrega: 27 de noviembre de 2026"
+                   data-desc="Investigación de seis alternativas a Git y seis a GitHub, con definición, características, ventajas, desventajas y capturas.">
+                  <span class="num">21</span>
+                  <span class="info">
+                    <span class="nombre-act">Alternativas a Git y a GitHub</span>
+                    <span class="breve">Investigación de 12 herramientas de control de versiones.</span>
+                  </span>
+                  <time class="fecha" datetime="2026-11-27">27 nov 2026</time>
+                  <img class="mini" src="actividades/actividad21-alternativas/img/captura.png" alt="" loading="lazy">
+                </a>
+              </li>
+            </ol>
+
+          </div>
+
+          <!-- Vista previa (solo en pantallas anchas) -->
+          <div class="col-lg-5 d-none d-lg-block">
+            <aside class="panel-previa" aria-live="polite">
+              <img id="panel-img" src="actividades/actividad01-internet-y-web/img/captura.png" alt="">
+              <div class="cuerpo">
+                <h3 id="panel-titulo">Internet y web</h3>
+                <p class="meta" id="panel-meta"></p>
+                <p class="desc" id="panel-desc"></p>
+                <a class="btn-sol" id="panel-enlace" href="actividades/actividad01-internet-y-web/index.html">Vista previa</a>
+              </div>
+            </aside>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>Deivy Alfredo Perez Rojas. Programación Web 1, Univalle Santa Cruz.</span>
+      <span>
+        <a href="https://github.com/Alfredo597" target="_blank" rel="noopener">GitHub</a>
+        &nbsp;&nbsp;
+        <a href="../index.html">Portafolio del grupo</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="../assets/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

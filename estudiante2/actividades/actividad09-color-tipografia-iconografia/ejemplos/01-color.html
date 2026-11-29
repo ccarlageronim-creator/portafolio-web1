@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Uso del color en HTML y CSS</title>
+<style>
+  body{font-family: Verdana, Geneva, sans-serif; margin:0; padding:30px; background:#f4f6f8; color:#222;}
+  h1{color:#1b2a4a;}
+  h2{color:#2e5aac; border-bottom:2px solid #2e5aac; padding-bottom:4px;}
+  .fila{display:flex; gap:16px; flex-wrap:wrap; margin:16px 0;}
+  .muestra{width:140px; padding:14px; border-radius:8px; color:#fff; font-size:13px; box-shadow:0 2px 6px rgba(0,0,0,.15);}
+
+  /* 1. Color por nombre */
+  .por-nombre{ background-color: tomato; }
+
+  /* 2. Color HEX */
+  .por-hex{ background-color: #2e5aac; }
+
+  /* 3. Color RGB / RGBA */
+  .por-rgb{ background-color: rgb(46, 163, 92); }
+  .por-rgba{ background-color: rgba(46, 163, 92, 0.55); color:#123; }
+
+  /* 4. Color HSL */
+  .por-hsl{ background-color: hsl(280, 60%, 45%); }
+
+  /* 5. Gradiente lineal como fondo de color */
+  .gradiente{ background: linear-gradient(135deg, #ff9966, #ff5e62); }
+
+  /* 6. Uso del color para dar jerarquía y estados */
+  .boton{
+    display:inline-block; padding:10px 18px; margin-top:10px;
+    background-color:#2e5aac; color:#fff; border:none; border-radius:6px;
+    text-decoration:none; font-weight:bold; transition: background-color .2s;
+  }
+  .boton:hover{ background-color:#173a75; }
+
+  .alerta-exito{ padding:10px; background:#e3f7e9; border-left:5px solid #2ea35c; margin:8px 0;}
+  .alerta-error{ padding:10px; background:#fdeaea; border-left:5px solid #d9453d; margin:8px 0;}
+</style>
+</head>
+<body>
+  <h1>Ejemplo: Uso del color en HTML y CSS</h1>
+
+  <h2>1. Formas de definir un color en CSS</h2>
+  <div class="fila">
+    <div class="muestra por-nombre">nombre: tomato</div>
+    <div class="muestra por-hex">hex: #2e5aac</div>
+    <div class="muestra por-rgb">rgb(46,163,92)</div>
+    <div class="muestra por-rgba">rgba(46,163,92,.55)</div>
+    <div class="muestra por-hsl">hsl(280,60%,45%)</div>
+    <div class="muestra gradiente">gradiente lineal</div>
+  </div>
+
+  <h2>2. El color como comunicador de estado</h2>
+  <div class="alerta-exito">Operación realizada con éxito (verde = éxito).</div>
+  <div class="alerta-error">Ha ocurrido un error (rojo = alerta).</div>
+
+  <h2>3. Color en elementos interactivos</h2>
+  <a href="#" class="boton">Botón principal</a>
+</body>
+</html>
