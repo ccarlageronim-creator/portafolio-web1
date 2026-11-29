@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio web de trabajos del semestre | Programación Web 1</title>
+  <meta name="description" content="Portafolio web de trabajos realizados durante el semestre en Programación Web 1, Univalle Santa Cruz.">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/grupo.css">
+</head>
+<body>
+  <header class="barra">
+    <nav class="container d-flex flex-wrap align-items-center justify-content-between py-3" aria-label="Principal">
+      <a class="marca" href="#inicio">Portafolio web 1</a>
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link" href="#integrantes">Integrantes</a></li>
+        <li class="nav-item"><a class="nav-link" href="estudiante1/index.html">Carla</a></li>
+        <li class="nav-item"><a class="nav-link" href="estudiante2/index.html">Deivy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada" id="inicio">
+      <div class="container">
+        <h1>Portafolio web de trabajos realizados durante el semestre</h1>
+        <p class="intro">
+          Aquí reunimos las actividades, prácticas e investigaciones que hicimos en Programación Web 1,
+          desde los primeros pasos con HTML hasta Bootstrap, el DOM y el control de versiones con Git.
+          Cada uno tiene su página personal con todos sus trabajos, y cada trabajo se abre tal como se entregó.
+        </p>
+        <ul class="integrantes" aria-label="Integrantes del equipo">
+          <li><span class="punto c" aria-hidden="true"></span>Carla Cecilia Geronimo Quiroz</li>
+          <li><span class="punto d" aria-hidden="true"></span>Deivy Alfredo Perez Rojas</li>
+        </ul>
+        <p class="materia">Programación Web 1 · Ingeniería en Sistemas · Univalle Santa Cruz · 2026</p>
+      </div>
+    </section>
+
+    <section class="seccion" id="integrantes" aria-labelledby="titulo-integrantes">
+      <div class="container">
+        <h2 id="titulo-integrantes" class="visually-hidden">Páginas personales</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <a class="tarjeta-persona carla" href="estudiante1/index.html">
+              <div class="monograma" aria-hidden="true">CG</div>
+              <h2>Carla Cecilia Geronimo Quiroz</h2>
+              <p class="rol">Estudiante 1</p>
+              <p class="desc">Sus actividades, prácticas y proyectos de las cinco unidades del curso.</p>
+              <span class="ir">Ver portafolio de Carla</span>
+            </a>
+          </div>
+          <div class="col-md-6">
+            <a class="tarjeta-persona deivy" href="estudiante2/index.html">
+              <div class="monograma" aria-hidden="true">DP</div>
+              <h2>Deivy Alfredo Perez Rojas</h2>
+              <p class="rol">Estudiante 2</p>
+              <p class="desc">21 actividades en 5 unidades: investigaciones, informes y páginas en HTML, CSS, Bootstrap y JavaScript.</p>
+              <span class="ir">Ver portafolio de Deivy</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>Proyecto final · Programación Web 1</span>
+      <a href="https://github.com/ccarlageronim-creator/portafolio-web1">Repositorio en GitHub</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
