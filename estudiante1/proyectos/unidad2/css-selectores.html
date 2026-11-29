@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica de CSS interno y selectores</title>
+    <style>
+     /*SELECTORES*/
+     /*SELECTORES por nombre de etiqueta*/
+     p {
+        /*reglas a aplicar al elemento p*/
+        color: rgb(238, 75, 16);
+        background-color: #f8eca5;
+     }
+     ul{
+        color: brown;
+        background-color: antiquewhite;
+        /*ejemplo de selector por identificador*/
+     }
+     #Homero{
+        color: black;
+        background-color: rgb(255, 195, 245);
+     }
+     #autor1{
+        color: rgb(9, 109, 14);
+     }
+     .frase{
+        color: rgb(226, 22, 22);
+     }
+     /*HREF Y SU VALOR QUE CONTENGA*/
+     [href="https://psicologiaymente.com/reflexiones/frases-simpsons"]{
+        background-color: chartreuse;
+     }
+     [href=""]{
+        background-color: #cbb2ec;
+     }
+     [href ="https://www.bing.com/search?pglt=2083&q=hola+mundo%7D&cvid=d435ef6f46654dae8eddf42ce7dfd361&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOdIBCDIyODdqMGo3qAIAsAIA&FORM=ANNTA1&DAF0=1&PC=U531"]{
+
+        color: #51199b;
+     }
+     #Carapapel {
+        color: #621bbe;
+        background-color: antiquewhite;
+     }
+     #YO {
+        color: #51199b;
+        background-color: azure;
+     }
+     #Elchanchitodetoystory{
+        background-color: rgb(201, 213, 250);
+     }
+     .frase1{
+        color: aqua;
+        background-color: rgb(0, 0, 0);
+     }
+     .frase2 {
+        color: azure;
+        background-color: chocolate;
+     }
+     .frase3 {
+        color: chartreuse;
+        background-color: darkblue;
+     }
+     /* Selección por ID */
+     #python { background-color: #3572A5; color: white; }     
+     #javascript { background-color: #ffe100; color: black; }    
+      #cpp { background-color: #eb9eb5; color: white; }     #java { background-color: #b07219; color: white; }   
+    /* Selección por Clases */
+    .backend { font-weight: bold; }     
+    .frontend { border: 2px solid black; }     
+    .movil { background-color: #e34c26; color: white; }     
+    .sistemas { background-color: #dea584; color: black; }
+    </style>
+</head>
+<body style="background-color: antiquewhite;">
+    <!--Atributo style 
+    etiquetas style
+     reglas; colot; red 
+     background-color:blue-->
+     <h2 style="color: rgb(107, 45, 165); background-color: rgb(214, 187, 231);">FORMAS PARA INCORPORAR CSS  en el HTML</h2>
+    <p style="color: rgb(243, 243, 243); background-color: rgb(19, 11, 85);">La opresión y la tiranía son una pequeña tasa por vivir en el país de la libertad.
+
+    </p>
+    <p>
+        No te prometo que lo intentaré, pero intentaré intentarlo.
+    </p>
+    
+    <ul>
+        <li id="autor1">Jame Carry</li>
+        <li>Toby Maguire</li>
+    </ul>
+    <p id="Homero">“Para empezar, presionar cualquier tecla”, ¿Dónde está la tecla cualquier?-Homero</p>
+
+    <p class="frase">"Dentro unos momentos el equipo de investigación gubernamental visitará nuestra central, así que aparenten estar ocupados y no abran la boca."</p>
+    
+    <!--SELECTOR POR ATRIBUTOS-->
+    <P>
+    
+    </P>
+    <a href="https://psicologiaymente.com/reflexiones/frases-simpsons">Busca tu frase  </a><br>
+    <a href="https://www.bing.com/search?pglt=2083&q=hola+mundo%7D&cvid=d435ef6f46654dae8eddf42ce7dfd361&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOdIBCDIyODdqMGo3qAIAsAIA&FORM=ANNTA1&DAF0=1&PC=U531">Tu animal espiritual segun lo que comes   </a><br>
+    <a href="">link  </a><br>
+
+    <!--PRACTICA 6 Frases celebres, seleccionar por id y clases-->
+    <h1 style="color: #51199b; background-color: #f8eca5;">PRACTICANDO</h1>
+    <p id="Carapapel">La Señorita Carapapel y el director estaban dentro de un armario haciendo bebés, y yo vi a los bebés, y uno de ellos se quedó mirándome.</p>
+    <p id="YO">Estaba descansando la vista</p>
+    <p id="Elchanchitodetoystory">"Lo veo y no lo creo"</p>
+
+    <h2>Frases motivadoras</h2>
+    <p class="frase1">La vida es aquello que te va sucediendo mientras te empeñas en hacer otros planes.” — John Lennon</p>
+    <p class="frase2">“No hay camino para la paz; la paz es el camino.” — Mahatma Gandhi</p>
+    <p class="frase3">“La vida es simple, pero insistimos en hacerla complicada.” — Confucio</p>
+
+    <ul>
+        <li id="python" >Python</li>
+        <li id="javascript">JavaScript</li>
+        <li id="cpp">C++</li>
+        <li id="java" >Java</li>
+        <li id="csharp" >C#</li>
+
+        <li class="backend">PHP</li>
+        <li class="frontend">TypeScript</li>
+        <li class="backend">Ruby</li>
+        <li class="sistemas">Go</li>
+        <li class="movil">Swift</li>
+    </ul>
+
+</body>
+</html>
